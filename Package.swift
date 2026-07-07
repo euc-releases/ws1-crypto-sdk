@@ -14,7 +14,7 @@ let package = Package(
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
-        .binaryTarget(name: "WS1CryptoSDK", url: "https://github.com/euc-releases/ws1-crypto-sdk/releases/download/25.06.0/crypto.xcframework.zip", checksum:"e289f84164a4086229823b56ecbf5e83330a7bc3cf025bdd4e7c758d7b953272")
+        .binaryTarget(name: "WS1CryptoSDK", url: "https://github.com/euc-releases/ws1-crypto-sdk/releases/download/26.06.0/crypto.xcframework.zip", checksum:"0360180624846de649ba32199b50675363669b9a2eb2b263fab3c4a551db97e9")
   
     ]
 )
